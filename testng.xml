@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="api.utilities.ExtentReportManager"></listener>
+    </listeners>
+    <test verbose="2" preserve-order="true" name="D:/Practice/RestAssuredPetAutomation/src/test/java/api/test">
+        <classes>
+            <!--class name="api.test.DdTests"/>-->
+            <!--class name="api.test.UserTestCases"/>-->
+            <class name="api.test.UserTestCasesUsingProperties"/>
+        </classes>
+    </test>
+</suite>
